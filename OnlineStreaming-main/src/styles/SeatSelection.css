@@ -1,0 +1,90 @@
+/* SeatSelection.css */
+
+.seat-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #1c1c1c;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+  color: #ffffff;
+  text-align: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #ffd700;
+}
+
+.seat-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.row-label {
+  margin-right: 10px;
+  font-weight: bold;
+  width: 25px;
+  color: #ffd700;
+}
+
+.seat {
+  width: 35px;
+  height: 35px;
+  margin: 3px;
+  background-color: #444;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #eee;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border: 2px solid transparent;
+}
+
+.seat:hover {
+  background-color: #666;
+  border-color: #ffd700;
+}
+
+.seat.selected {
+  background-color: #32cd32;
+  color: white;
+  border-color: #32cd32;
+}
+
+.selection-summary {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  color: #ffd700;
+}
+
+.pay-button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background-color: #ffd700;
+  color: #000;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.pay-button:hover {
+  background-color: #e5c100;
+  transform: scale(1.05);
+}

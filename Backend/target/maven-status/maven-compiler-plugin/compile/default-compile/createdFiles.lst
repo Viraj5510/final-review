@@ -1,0 +1,7 @@
+com\onlinestreaming\BackendApplication.class
+com\onlinestreaming\controller\AuthController.class
+com\onlinestreaming\repository\UserRepository.class
+com\onlinestreaming\entity\User.class
+com\onlinestreaming\entity\User$Role.class
+com\onlinestreaming\util\JwtUtil.class
+com\onlinestreaming\config\SecurityConfig.class
